@@ -3,8 +3,8 @@ Welcome to the CVC wiki!
 CVC (Circuit Validity Checker) is a program that checks a netlist for problems in circuit design.
 
 Input:  
-CDL Netlist (CDL:circuit definition language) is a SPICE-like format used to represent the schematic during LVS (layout-vs-schematic) using [Mentor Graphics Calibre](https://www.mentor.com/products/ic_nanometer_design/verification-signoff/circuit-verification/calibre-nmlvs/) EDA tool  
-Signal and device settings
++ CDL Netlist (CDL:circuit definition language) is a SPICE-like format used to represent the schematic during LVS (layout-vs-schematic) using [Mentor Graphics Calibre](https://www.mentor.com/products/ic_nanometer_design/verification-signoff/circuit-verification/calibre-nmlvs/) EDA tool  
++ Signal and device settings
 
 Output:  
-List of possible errors
++ List of possible errors
