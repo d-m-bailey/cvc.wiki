@@ -8,9 +8,10 @@ There are 2 types of leak errors.
 Common circuits that generate leak errors:
 * Power detection circuits:  
 Power detection often involves circuits that have a small leak current.  
-Check the sim levels of the output signals to verify correct operation.  
+1. Check the sim levels of the output signals to verify correct operation.  
 The output of power detection circuit is often calculated incorrectly, resulting in many false errors.  
-Add internal power settings to ensure that detection circuit output levels are correct.
+Add internal power settings to ensure that detection circuit output levels are correct.  
+1. If the output levels are correct and the leaks detected have sufficiently low leak current, set the error level to 'ignore'.
 
 電源感知回路
 
