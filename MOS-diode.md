@@ -1,3 +1,4 @@
+English [[Japanese|日本語]]
 # MOS diode
 A MOS diode is a mosfet with the gate and drain connected.  
 Generally, the source and bulk are also connected, but this is not required.  
@@ -19,3 +20,5 @@ If the propagated voltage is incorrect, add the correct minimum or maximum volta
 * MOS diodes in series with MOS switches. (add minimum/maximum definition)
 * Undefined power. (define the power)
 * Incorrect minimum/maximum level propagated. (set correct minimum/maximum power level)
+
+日本語　[[英語|English]]
