@@ -9,9 +9,13 @@ Ex: `VDD` _The top level VDD net_
 - Macros can defined for use in calculations.  
 Ex: `#define Vth 0.2`  
 `bias min@Vth`
+- In addition to the normal '+-*/()' operators, '<>' may be used to get the minimum or maximum of 2 values. Precedence for '<>' is the same as multiplication or division.  
+Ex: `bias max@VDD<Vth[NCH]` _If VDD < Vth[NCH], the maximum of `bias` would be limited to 0V._  
+- Model Vth specified in the model file can be used in calculations.  
+Ex: `pbias max@VDD+2*Vth[PCH]`
 - Top level nets without special characters automatically become macros.  
 Ex: `VDD power 1.2`  
-`VDDH power VDD/2
+`VDDH power VDD/2`
 - Use `port` to define external min/max for input nets.  
 Ex: `A1 port min@VSS max@VDD`  
 - Use `resistor` to force resistor calculations.  
@@ -23,7 +27,8 @@ Ex: `A1 port min@VSS max@VDD`
 Ex: `#define family VDD_TOP VDD,VDDB`     
 - Using macros also creates a _family_ relationship.  
 Ex: `VDDA power VDD` _VDD and VDDA belong to the same family (VDD)._  
-- Interaction between families can be restricted or prohibited.  
+`VDDH analog VDD/2` _VDDH also belongs to the VDD family._
+- Interaction between families can be restricted or prohibited. This allows error detection between power with the same voltage.  
 Ex: `#define family VDD VDD,VDDA`  
 `VDDC prohibit@VDD` _Any connection from VDDC to VDD or VDDA is an error_  
 `VDDB permit@VDD` _Any connection from VDDB to power other than VDD or VDDA is an error_  
