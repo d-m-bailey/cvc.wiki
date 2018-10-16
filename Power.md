@@ -32,3 +32,9 @@ Ex: `VDDA power VDD` _VDD and VDDA belong to the same family (VDD)._
 Ex: `#define family VDD VDD,VDDA`  
 `VDDC prohibit@VDD` _Any connection from VDDC to VDD or VDDA is an error_  
 `VDDB permit@VDD` _Any connection from VDDB to power other than VDD or VDDA is an error_  
+- Power settings for blocks may be defined in separate files (instance power settings).  
+Ex: `monitor circuit monitor.normal` _Read settings for the monitor subcircuit from `power.monitor.normal`_  
+`/Xtop/Xmonitor instance monitor.standby` _Read settings for the instance `/Xtop/Xmonitor` from `power.monitor.standby`_  
+- External power settings in instance power files are ignored, but the parent nets must be defined as power.  
+- External inputs in instance power files are changed to expected values.
+- Internal nets in instance power files are defined using power values overridden with parent values. 
