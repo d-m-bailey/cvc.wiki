@@ -15,15 +15,15 @@ Output:
 + List of possible errors
   </summary>
 
-* Logic shorts
-* Possible leaks
-* Hi-Z inputs
-* Forward biased diodes
-* Mosfet gate vs source
-* Mosfet source vs drain
-* Electrical over-stress
-* LDD devices with incorrect source
-* Expected value check
+    * Logic shorts
+    * Possible leaks
+    * Hi-Z inputs
+    * Forward biased diodes
+    * Mosfet gate vs source
+    * Mosfet source vs drain
+    * Electrical over-stress
+    * LDD devices with incorrect source
+    * Expected value check
  </details>
 
 </details>
