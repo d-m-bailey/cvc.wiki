@@ -12,7 +12,7 @@ Input:
 Output: 
  <details>
   <summary> 
-  List of possible errors
+    List of possible errors
   </summary>
 
     * Logic shorts
