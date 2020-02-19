@@ -26,6 +26,8 @@ Output:
 * Expected value check
  </details>
 
+</details>
+
 <details>
  <summary> Installation & Requirements </summary>
 
