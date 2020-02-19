@@ -11,9 +11,7 @@ Input:
 
 Output: 
 + <details>
-  <summary> 
-List of possible errors
-  </summary>
+  <summary> List of possible errors</summary>
 
   * Logic shorts
   * Possible leaks
