@@ -9,8 +9,21 @@ Input:
 + CDL Netlist (CDL:circuit definition language) is a SPICE-like format used to represent the schematic during LVS (layout-vs-schematic) using [Mentor Graphics Calibre](https://www.mentor.com/products/ic_nanometer_design/verification-signoff/circuit-verification/calibre-nmlvs/ "Mentor Calibre nmLVS") EDA tool  
 + Signal and device settings
 
-Output:  
+Output: 
+<details>
+ <summary> 
 + List of possible errors
+ </summary>
+
+* Logic shorts
+* Possible leaks
+* Hi-Z inputs
+* Forward biased diodes
+* Mosfet gate vs source
+* Mosfet source vs drain
+* Electrical over-stress
+* LDD devices with incorrect source
+* Expected value check
 </details>
 
 <details>
