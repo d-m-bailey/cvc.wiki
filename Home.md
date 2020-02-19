@@ -13,3 +13,11 @@ Output:
 + List of possible errors
 </details>
 
+<details>
+ <summary> Installation & Requirements </summary>
+
+Requirements
+* gcc 4.9.3+
+* Python 2.7.14+
+* Kivy 1.10+
+</details>
