@@ -2,7 +2,7 @@ Welcome to the CVC wiki!
 
 CVC (Circuit Validity Checker) is a program that checks a netlist for problems in circuit design.
 
-<detail>
+<details>
  <summary> Input/Output Overview </summary>
 
 Input:  
@@ -11,5 +11,5 @@ Input:
 
 Output:  
 + List of possible errors
-</detail>
+</details>
 
