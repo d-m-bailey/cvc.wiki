@@ -10,10 +10,10 @@ Input:
 + Signal and device settings
 
 Output: 
-<details>
- <summary> 
+ <details>
+  <summary> 
 + List of possible errors
- </summary>
+  </summary>
 
 * Logic shorts
 * Possible leaks
@@ -24,7 +24,7 @@ Output:
 * Electrical over-stress
 * LDD devices with incorrect source
 * Expected value check
-</details>
+ </details>
 
 <details>
  <summary> Installation & Requirements </summary>
